@@ -475,7 +475,10 @@ export default function App() {
   return (
     <div className="page">
       <header className="header">
-        <p className="eyebrow">Policy assistant</p>
+        <p className="eyebrow brand-eyebrow">
+          <img src="/brand/mark.svg" alt="CompCode Solutions" width="24" height="24" />
+          Policy assistant
+        </p>
         <h1>Contoso Policy Assistant</h1>
         <p className="lede">
           Ask questions about company policies and get grounded answers with citations.
