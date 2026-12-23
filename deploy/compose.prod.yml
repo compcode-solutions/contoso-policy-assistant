@@ -1,3 +1,6 @@
+# The project name the server uses: a run without -p must not start a second copy under the folder name.
+name: contoso
+
 networks:
   coolify:
     external: true
